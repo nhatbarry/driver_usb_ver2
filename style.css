@@ -1,0 +1,81 @@
+/* --- Nền cửa sổ chính --- */
+window {
+    background-color: #282a36;
+    color: #f8f8f2;
+}
+
+/* --- Thanh HeaderBar hiện đại (Thay cho thanh title cũ) --- */
+headerbar {
+    background-color: #44475a;
+    border-bottom: 2px solid #bd93f9;
+    color: #f8f8f2;
+    padding: 6px;
+}
+
+headerbar title {
+    font-weight: bold;
+    font-size: 14pt;
+}
+
+headerbar subtitle {
+    font-size: 10pt;
+    color: #8be9fd;
+}
+
+/* --- Các thẻ Tab (Notebook) --- */
+notebook header {
+    background-color: #282a36;
+}
+
+notebook tab {
+    background-color: #44475a;
+    color: #f8f8f2;
+    padding: 8px 20px;
+    border-radius: 8px 8px 0 0; /* Bo tròn góc trên */
+    border: none;
+    font-weight: bold;
+}
+
+notebook tab:checked {
+    background-color: #6272a4;
+    color: #ffffff;
+    border-bottom: 3px solid #ff79c6; /* Gạch chân tab đang mở */
+}
+
+/* --- Nút bấm (Button) --- */
+button {
+    background-color: #6272a4;
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 8px 16px;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #bd93f9;
+    color: #282a36;
+}
+
+/* --- Ô nhập liệu (Entry) --- */
+entry {
+    background-color: #1e1f29;
+    color: #50fa7b;
+    border: 1px solid #6272a4;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+/* --- Màn hình Log USB (Hacker style) --- */
+textview text {
+    background-color: #1e1f29;
+    color: #50fa7b; /* Màu xanh lá ma trận */
+    font-family: monospace;
+    font-size: 11pt;
+}
+
+/* --- Nút Checkbox (Cho keymap) --- */
+checkbutton {
+    padding: 6px;
+}
